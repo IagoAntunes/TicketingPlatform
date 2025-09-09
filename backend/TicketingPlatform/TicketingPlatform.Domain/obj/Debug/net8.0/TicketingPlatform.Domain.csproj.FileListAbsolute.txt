@@ -1,0 +1,12 @@
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\bin\Debug\net8.0\TicketingPlatform.Domain.deps.json
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\bin\Debug\net8.0\TicketingPlatform.Domain.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\bin\Debug\net8.0\TicketingPlatform.Domain.pdb
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.AssemblyInfoInputs.cache
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.AssemblyInfo.cs
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.csproj.CoreCompileInputs.cache
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\refint\TicketingPlatform.Domain.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.pdb
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\ref\TicketingPlatform.Domain.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.csproj.AssemblyReference.cache

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "6sY0jh6X5SM=",
+  "success": true,
+  "projectFilePath": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Domain\\TicketingPlatform.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\mongodb.bson\\3.4.3\\mongodb.bson.3.4.3.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\5.0.0\\system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

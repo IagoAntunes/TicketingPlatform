@@ -1,0 +1,17 @@
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\bin\Debug\net8.0\TicketingPlatform.Application.deps.json
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\bin\Debug\net8.0\TicketingPlatform.Application.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\bin\Debug\net8.0\TicketingPlatform.Application.pdb
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\TicketingPlatform.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\TicketingPlatform.Application.AssemblyInfoInputs.cache
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\TicketingPlatform.Application.AssemblyInfo.cs
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\TicketingPlatform.Application.csproj.CoreCompileInputs.cache
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\TicketingPlatform.Application.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\refint\TicketingPlatform.Application.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\TicketingPlatform.Application.pdb
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\ref\TicketingPlatform.Application.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\TicketingPlatform.Application.csproj.AssemblyReference.cache
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\bin\Debug\net8.0\TicketingPlatform.Core.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\bin\Debug\net8.0\TicketingPlatform.Domain.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\bin\Debug\net8.0\TicketingPlatform.Core.pdb
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\bin\Debug\net8.0\TicketingPlatform.Domain.pdb
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Application\obj\Debug\net8.0\Ticketin.2CDDFD6E.Up2Date

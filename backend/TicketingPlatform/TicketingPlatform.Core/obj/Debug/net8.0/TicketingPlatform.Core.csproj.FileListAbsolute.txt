@@ -1,0 +1,12 @@
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\bin\Debug\net8.0\TicketingPlatform.Core.deps.json
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\bin\Debug\net8.0\TicketingPlatform.Core.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\bin\Debug\net8.0\TicketingPlatform.Core.pdb
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\obj\Debug\net8.0\TicketingPlatform.Core.csproj.AssemblyReference.cache
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\obj\Debug\net8.0\TicketingPlatform.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\obj\Debug\net8.0\TicketingPlatform.Core.AssemblyInfoInputs.cache
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\obj\Debug\net8.0\TicketingPlatform.Core.AssemblyInfo.cs
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\obj\Debug\net8.0\TicketingPlatform.Core.csproj.CoreCompileInputs.cache
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\obj\Debug\net8.0\TicketingPlatform.Core.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\obj\Debug\net8.0\refint\TicketingPlatform.Core.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\obj\Debug\net8.0\TicketingPlatform.Core.pdb
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Core\obj\Debug\net8.0\ref\TicketingPlatform.Core.dll

@@ -1,12 +1,44 @@
 [
   {
-    "ContainingType": "TicketingPlatform.API.Controllers.AuthController",
-    "Method": "Get",
-    "RelativePath": "api/Auth",
+    "ContainingType": "TicketingPlatform.API.Controllers.ServiceCategoryController",
+    "Method": "Create",
+    "RelativePath": "api/ServiceCategory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TicketingPlatform.Application.Requests.CreateServiceCategoryRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TicketingPlatform.API.Controllers.ServiceCategoryController",
+    "Method": "GetAll",
+    "RelativePath": "api/ServiceCategory",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TicketingPlatform.API.Controllers.ServiceCategoryController",
+    "Method": "Delete",
+    "RelativePath": "api/ServiceCategory/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
     "ReturnTypes": []
   },
   {
@@ -36,6 +68,48 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "TicketingPlatform.API.Controllers.ServiceCategoryController",
+    "Method": "UpdateStatus",
+    "RelativePath": "changeStatus/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TicketingPlatform.API.Controllers.AuthController",
+    "Method": "DeleteClient",
+    "RelativePath": "client/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TicketingPlatform.API.Controllers.AuthController",
+    "Method": "Get",
+    "RelativePath": "clients",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "TicketingPlatform.API.Controllers.AuthController",
     "Method": "Login",
     "RelativePath": "login",
@@ -62,6 +136,54 @@
       {
         "Name": "request",
         "Type": "TicketingPlatform.Application.Requests.RegisterUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TicketingPlatform.API.Controllers.AuthController",
+    "Method": "DeleteTechnical",
+    "RelativePath": "technical/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TicketingPlatform.API.Controllers.AuthController",
+    "Method": "RegisterTechnical",
+    "RelativePath": "technical/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TicketingPlatform.Application.Requests.RegisterTechnicalRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TicketingPlatform.API.Controllers.TicketController",
+    "Method": "UpdateStatus",
+    "RelativePath": "updateStatus",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TicketingPlatform.Application.Requests.UpdateTicketStatusRequest",
         "IsRequired": true
       }
     ],

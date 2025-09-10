@@ -3,24 +3,19 @@
   "WorkspaceRootPath": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CAEA3256-9F54-4749-B5E3-6A18AF333939}|TicketingPlatform.Domain\\TicketingPlatform.Domain.csproj|c:\\iagoferreira\\projetos\\ticketingplatform\\backend\\ticketingplatform\\ticketingplatform.domain\\dtos\\ticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CAEA3256-9F54-4749-B5E3-6A18AF333939}|TicketingPlatform.Domain\\TicketingPlatform.Domain.csproj|solutionrelative:ticketingplatform.domain\\dtos\\ticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Roaming\\Microsoft\\UserSecrets\\3397c378-e9e9-47de-ac8e-16833b3768cf\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4E63C7B-CF8D-4E7A-88B6-04F4FC1BC673}|TicketingPlatform.Application\\TicketingPlatform.Application.csproj|c:\\iagoferreira\\projetos\\ticketingplatform\\backend\\ticketingplatform\\ticketingplatform.application\\services\\implementation\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4E63C7B-CF8D-4E7A-88B6-04F4FC1BC673}|TicketingPlatform.Application\\TicketingPlatform.Application.csproj|solutionrelative:ticketingplatform.application\\services\\implementation\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BB7A1FBB-A7B7-4E71-8001-FAE9111A1D9A}|TicketingPlatform.API\\TicketingPlatform.API.csproj|c:\\iagoferreira\\projetos\\ticketingplatform\\backend\\ticketingplatform\\ticketingplatform.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7A1FBB-A7B7-4E71-8001-FAE9111A1D9A}|TicketingPlatform.API\\TicketingPlatform.API.csproj|solutionrelative:ticketingplatform.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CAEA3256-9F54-4749-B5E3-6A18AF333939}|TicketingPlatform.Domain\\TicketingPlatform.Domain.csproj|c:\\iagoferreira\\projetos\\ticketingplatform\\backend\\ticketingplatform\\ticketingplatform.domain\\entities\\ticketentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CAEA3256-9F54-4749-B5E3-6A18AF333939}|TicketingPlatform.Domain\\TicketingPlatform.Domain.csproj|solutionrelative:ticketingplatform.domain\\entities\\ticketentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BB7A1FBB-A7B7-4E71-8001-FAE9111A1D9A}|TicketingPlatform.API\\TicketingPlatform.API.csproj|c:\\iagoferreira\\projetos\\ticketingplatform\\backend\\ticketingplatform\\ticketingplatform.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7A1FBB-A7B7-4E71-8001-FAE9111A1D9A}|TicketingPlatform.API\\TicketingPlatform.API.csproj|solutionrelative:ticketingplatform.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BB7A1FBB-A7B7-4E71-8001-FAE9111A1D9A}|TicketingPlatform.API\\TicketingPlatform.API.csproj|c:\\iagoferreira\\projetos\\ticketingplatform\\backend\\ticketingplatform\\ticketingplatform.api\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BB7A1FBB-A7B7-4E71-8001-FAE9111A1D9A}|TicketingPlatform.API\\TicketingPlatform.API.csproj|solutionrelative:ticketingplatform.api\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{93F15A43-75D8-49D2-9122-A24D8DCE4A0D}|TicketingPlatform.Infrastructure\\TicketingPlatform.Infrastructure.csproj|c:\\iagoferreira\\projetos\\ticketingplatform\\backend\\ticketingplatform\\ticketingplatform.infrastructure\\repository\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{93F15A43-75D8-49D2-9122-A24D8DCE4A0D}|TicketingPlatform.Infrastructure\\TicketingPlatform.Infrastructure.csproj|solutionrelative:ticketingplatform.infrastructure\\repository\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E4E63C7B-CF8D-4E7A-88B6-04F4FC1BC673}|TicketingPlatform.Application\\TicketingPlatform.Application.csproj|c:\\iagoferreira\\projetos\\ticketingplatform\\backend\\ticketingplatform\\ticketingplatform.application\\requests\\registeruserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E63C7B-CF8D-4E7A-88B6-04F4FC1BC673}|TicketingPlatform.Application\\TicketingPlatform.Application.csproj|solutionrelative:ticketingplatform.application\\requests\\registeruserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -43,66 +38,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "TicketDto.cs",
-              "DocumentMoniker": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Domain\\Dtos\\TicketDto.cs",
-              "RelativeDocumentMoniker": "TicketingPlatform.Domain\\Dtos\\TicketDto.cs",
-              "ToolTip": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Domain\\Dtos\\TicketDto.cs",
-              "RelativeToolTip": "TicketingPlatform.Domain\\Dtos\\TicketDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T01:48:04.363Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TicketEntity.cs",
-              "DocumentMoniker": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Domain\\Entities\\TicketEntity.cs",
-              "RelativeDocumentMoniker": "TicketingPlatform.Domain\\Entities\\TicketEntity.cs",
-              "ToolTip": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Domain\\Entities\\TicketEntity.cs",
-              "RelativeToolTip": "TicketingPlatform.Domain\\Entities\\TicketEntity.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T01:56:35.345Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TicketController.cs",
-              "DocumentMoniker": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.API\\Controllers\\TicketController.cs",
-              "RelativeDocumentMoniker": "TicketingPlatform.API\\Controllers\\TicketController.cs",
-              "ToolTip": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.API\\Controllers\\TicketController.cs",
-              "RelativeToolTip": "TicketingPlatform.API\\Controllers\\TicketController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBoAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T01:03:30.043Z",
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Roaming\\Microsoft\\UserSecrets\\3397c378-e9e9-47de-ac8e-16833b3768cf\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Users\\User\\AppData\\Roaming\\Microsoft\\UserSecrets\\3397c378-e9e9-47de-ac8e-16833b3768cf\\secrets.json",
+              "ToolTip": "C:\\Users\\User\\AppData\\Roaming\\Microsoft\\UserSecrets\\3397c378-e9e9-47de-ac8e-16833b3768cf\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\User\\AppData\\Roaming\\Microsoft\\UserSecrets\\3397c378-e9e9-47de-ac8e-16833b3768cf\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T20:47:29.833Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "TicketService.cs",
-              "DocumentMoniker": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Application\\Services\\Implementation\\TicketService.cs",
-              "RelativeDocumentMoniker": "TicketingPlatform.Application\\Services\\Implementation\\TicketService.cs",
-              "ToolTip": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Application\\Services\\Implementation\\TicketService.cs",
-              "RelativeToolTip": "TicketingPlatform.Application\\Services\\Implementation\\TicketService.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAnAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.API\\Program.cs",
+              "RelativeDocumentMoniker": "TicketingPlatform.API\\Program.cs",
+              "ToolTip": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.API\\Program.cs",
+              "RelativeToolTip": "TicketingPlatform.API\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAD4vw8AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T01:00:25.577Z",
+              "WhenOpened": "2025-09-10T20:46:27.383Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "TicketRepository.cs",
-              "DocumentMoniker": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Infrastructure\\Repository\\TicketRepository.cs",
-              "RelativeDocumentMoniker": "TicketingPlatform.Infrastructure\\Repository\\TicketRepository.cs",
-              "ToolTip": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Infrastructure\\Repository\\TicketRepository.cs",
-              "RelativeToolTip": "TicketingPlatform.Infrastructure\\Repository\\TicketRepository.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAbAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "RegisterUserRequest.cs",
+              "DocumentMoniker": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Application\\Requests\\RegisterUserRequest.cs",
+              "RelativeDocumentMoniker": "TicketingPlatform.Application\\Requests\\RegisterUserRequest.cs",
+              "ToolTip": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.Application\\Requests\\RegisterUserRequest.cs",
+              "RelativeToolTip": "TicketingPlatform.Application\\Requests\\RegisterUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T01:53:12.955Z",
+              "WhenOpened": "2025-09-10T20:40:53.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TicketingPlatform.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\iagoferreira\\projetos\\TicketingPlatform\\backend\\TicketingPlatform\\TicketingPlatform.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TicketingPlatform.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T20:40:49.558Z",
               "EditorCaption": ""
             }
           ]

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TicketingPlatform.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+72cbab487890512ad3072ca0732e2c2d04c3e6dc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b4a2ced841569143f53c9222768b5c6679161465")]
 [assembly: System.Reflection.AssemblyProductAttribute("TicketingPlatform.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TicketingPlatform.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

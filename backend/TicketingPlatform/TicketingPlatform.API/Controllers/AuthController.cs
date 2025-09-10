@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using System.Threading.Tasks;
 using TicketingPlatform.Application.Requests;
 using TicketingPlatform.Application.Services.Interface;
 using TicketingPlatform.Core.Utils;
@@ -28,6 +29,14 @@ namespace TicketingPlatform.API.Controllers
 
             return result.ToActionResult();
         }
+        [Authorize(Roles = "ADMIN")]
+        [HttpPost("/technical/register")]
+        public async Task<IActionResult> RegisterTechnical([FromBody] RegisterTechnicalRequest request)
+        {
+            var result = await authService.RegisterTechnical(request);
+
+            return result.ToActionResult();
+        }
 
         [HttpPost("/login")]
         public async Task<IActionResult> Login([FromBody] LoginUserRequest request)
@@ -36,11 +45,28 @@ namespace TicketingPlatform.API.Controllers
 
             return result.ToActionResult();
         }
-        [Authorize]
-        [HttpGet]
-        public IActionResult Get()
+        [Authorize(Roles = "ADMIN")]
+        [HttpGet("/clients")]
+        public async Task<IActionResult> Get()
         {
-            return Ok("Auth Service is running...");
+            var result = await authService.GetClients();
+            return result.ToActionResult();
+        }
+
+        [Authorize(Roles = "ADMIN")]
+        [HttpDelete("/client/{id}")]
+        public async Task<IActionResult> DeleteClient([FromRoute] string id)
+        {
+            var result = await authService.DeleteClient(id);
+            return result.ToActionResult();
+        }
+
+        [Authorize(Roles = "ADMIN")]
+        [HttpDelete("/technical/{id}")]
+        public async Task<IActionResult> DeleteTechnical([FromRoute] string id)
+        {
+            var result = await authService.DeleteTechnical(id);
+            return result.ToActionResult();
         }
     }
 }

@@ -6,8 +6,9 @@ namespace TicketingPlatform.Application.Services.Interface
 {
     public interface ITicketService
     {
-        public Task<ResultOfT<List<TicketDto>>> GetAll(string userId);
+        public Task<ResultOfT<List<TicketDto>>> GetTicketsByRole(string userId, string roleName);
         public Task<ResultBase> CreateTicketAsync(CreateTicketRequest request, string userId);
+        public Task<ResultBase> UpdateTicketStatus(UpdateTicketStatusRequest request, string userId);
 
     }
 }

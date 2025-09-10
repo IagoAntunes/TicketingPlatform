@@ -25,7 +25,8 @@ namespace TicketingPlatform.API.Controllers
         public async Task<IActionResult> GetAll()
         {
             var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
-            var result = await service.GetAll(userId);
+            var role = User.FindFirstValue(ClaimTypes.Role);
+            var result = await service.GetTicketsByRole(userId, role);
             return result.ToActionResult();
         }
 
@@ -40,6 +41,19 @@ namespace TicketingPlatform.API.Controllers
 
             var result = await service.CreateTicketAsync(request,userId);
             return result.ToActionResult();
+        }
+
+        [HttpPost("/updateStatus")]
+        public async Task<IActionResult> UpdateStatus([FromBody] UpdateTicketStatusRequest request)
+        {
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (userId == null)
+            {
+                return Unauthorized();
+            }
+            var result = await service.UpdateTicketStatus(request, userId); 
+            return result.ToActionResult();
+
         }
 
     }

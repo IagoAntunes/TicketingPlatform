@@ -23,6 +23,8 @@ namespace TicketingPlatform.Domain.Entities
         public string ServiceCategoryId { get; set; }
         [BsonElement("userId")]
         public string UserId { get; set; }
+        [BsonElement("technicalId")]
+        public string TechnicalId { get; set; }
         [BsonElement("status")]
         public string Status { get; set; }
 

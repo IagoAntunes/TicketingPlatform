@@ -23,6 +23,7 @@ namespace TicketingPlatform.Application
             services.AddScoped<IAuthService, AuthService>();
             services.AddScoped<ITicketService, TicketService>();
             services.AddScoped<IRoleService, RoleService>();
+            services.AddScoped<IServiceCategoryService, ServiceCategoryService>();
 
 
             return services;

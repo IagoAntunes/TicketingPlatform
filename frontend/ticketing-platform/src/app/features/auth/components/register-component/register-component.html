@@ -1,0 +1,30 @@
+<div class="card-register-form">
+    <h3 class="title">Crie sua conta</h3>
+    <span class="subtitle">Informe seu nome, e-mail e senha</span>
+    <div>
+        <form class="register-form" #exampleForm="ngForm" (ngSubmit)="onSubmit()">
+            <div class="field-name">
+                <label for="name">NOME</label>
+                <input type="text" placeholder="Digite o nome completo" pInputText [(ngModel)]="name" name="name" required />
+            </div>
+            <div class="field-email">
+                <label for="email">E-MAIL</label>
+                <input type="text" placeholder="exemplo@mail.com" pInputText [(ngModel)]="email" name="email" required />
+            </div>
+            <div class="field-password">
+                <label for="password">SENHA</label>
+                <input type="password" placeholder="Digite sua senha" pInputText [(ngModel)]="password" name="password" required/>
+            </div>
+            <button pButton [disabled]="!exampleForm.valid" [loading]="isLoading">
+                <span pButtonLabel>Entrar</span>
+            </button>
+        </form>
+    </div>
+</div>
+<div class="card-already-have-account">
+    <h3 class="title">Já tem uma conta?</h3>
+    <span class="subtitle">Entre agora mesmo</span>
+    <button pButton severity="secondary" (click)="onChangeToLogin()">
+        <span pButtonLabel>Acessar conta</span>
+    </button>
+</div>

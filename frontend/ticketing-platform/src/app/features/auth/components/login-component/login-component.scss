@@ -1,0 +1,84 @@
+.card-login-form{
+    display: flex;
+    flex-direction: column;
+
+    padding: 28px;
+    border: 1px solid #E3E5E8;
+    border-radius: 10px;
+    min-width: 400px;
+
+    margin-bottom: 16px;
+
+    .title{
+        font-size: 20px;
+        font-weight: bold;
+        color: #1E2024;
+        margin-bottom: 4px;
+    }
+    .subtitle{
+        color: #535964;
+        font-size: 14px;
+    }
+
+    .login-form{
+        margin-top: 40px;
+
+        input{
+            width: 100%;
+            margin-top: 4px;
+        }
+
+        label{
+            font-size: 12px;
+            font-weight: bold;
+            color: #535964;
+        }
+        
+        .field-email{
+            margin-bottom: 20px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 30px;
+            background-color: #1E2024;
+            border: none;
+            padding: 14px;
+
+            span{
+                color: white;
+            }
+
+        }
+
+    }
+
+}
+
+.card-no-account{
+    display: flex;
+    flex-direction: column;
+
+    padding: 28px;
+    border: 1px solid #E3E5E8;
+    border-radius: 10px;
+    min-width: 400px;
+
+    .title{
+        font-size: 20px;
+        font-weight: bold;
+        color: #1E2024;
+        margin-bottom: 4px;
+    }
+    .subtitle{
+        color: #535964;
+        font-size: 14px;
+    }
+    button {
+        width: 100%;
+        margin-top: 20px;
+        border: none;
+        padding: 14px;
+    }
+
+}

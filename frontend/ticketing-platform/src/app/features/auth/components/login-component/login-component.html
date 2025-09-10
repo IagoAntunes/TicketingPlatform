@@ -1,0 +1,26 @@
+<div class="card-login-form">
+    <h3 class="title">Acesse o portal</h3>
+    <span class="subtitle">Entre usando seu e-mail e senha cadastrados</span>
+    <div>
+        <form class="login-form" #exampleForm="ngForm" (ngSubmit)="onSubmit()">
+            <div class="field-email">
+            <label for="email">E-MAIL</label>
+            <input type="text" placeholder="exemplo@mail.com" pInputText [(ngModel)]="email" name="email" required />
+            </div>
+            <div class="field-password">
+                <label for="password">SENHA</label>
+                <input type="password" placeholder="Digite sua senha" pInputText [(ngModel)]="password" name="password" required/>
+            </div>
+            <button pButton [disabled]="!exampleForm.valid" [loading]="isLoading">
+                <span pButtonLabel>Entrar</span>
+            </button>
+        </form>
+    </div>
+</div>
+<div class="card-no-account">
+    <h3 class="title">Ainda não tem uma conta?</h3>
+    <span class="subtitle">Cadastre agora mesmo</span>
+    <button pButton severity="secondary" (click)="onChangeToCreateAccount()">
+        <span pButtonLabel>Criar conta</span>
+    </button>
+</div>

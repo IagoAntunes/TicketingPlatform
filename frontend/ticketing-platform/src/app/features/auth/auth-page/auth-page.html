@@ -1,0 +1,17 @@
+<div class="auth-container">
+    <div class="image-container">
+        <img src="img_login_background.png" class="img-background" alt="Background" />
+    </div>
+    <div class="auth-form-container">   
+        <p-toast></p-toast>
+        <div class="logo">
+            <img src="ic_logo_light.svg" alt="">
+            <span>HelpDesk</span>
+        </div>
+        @if (isLogin) {
+            <app-login-component  (onChangedToCreateAccount)="toggleForm()" />
+        }@else {
+            <app-register-component (onChangedToLogin)="toggleForm()" />
+        }
+    </div>
+</div>

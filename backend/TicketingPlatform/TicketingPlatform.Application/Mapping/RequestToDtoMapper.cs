@@ -9,6 +9,7 @@ namespace TicketingPlatform.Application.Mapping
         public RequestToDtoMapper()
         {
             CreateMap<RegisterUserRequest, RegisterUserDto>();
+            CreateMap<CreateTicketRequest, CreateTicketDto>();
         }
     }
 }

@@ -10,3 +10,4 @@ C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPl
 C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.pdb
 C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\ref\TicketingPlatform.Domain.dll
 C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.csproj.AssemblyReference.cache
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Domain\obj\Debug\net8.0\TicketingPlatform.Domain.sourcelink.json

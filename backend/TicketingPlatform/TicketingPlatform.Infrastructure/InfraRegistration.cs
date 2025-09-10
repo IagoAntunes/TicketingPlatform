@@ -15,6 +15,8 @@ namespace TicketingPlatform.Infrastructure
         )
         {
             services.AddScoped<IAuthRepository, AuthRepository>();
+            services.AddScoped<IServiceCategoryRepository, ServiceCategoryRepository>();
+            services.AddScoped<ITicketRepository, TicketRepository>();
             services.AddScoped<IRoleRepository, RoleRepository>();
             services.AddSingleton<MongoDbService>();
             services.AddSingleton<IMongoClient>(sp =>

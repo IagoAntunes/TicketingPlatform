@@ -13,3 +13,4 @@ C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPl
 C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Infrastructure\bin\Debug\net8.0\TicketingPlatform.Domain.dll
 C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Infrastructure\bin\Debug\net8.0\TicketingPlatform.Domain.pdb
 C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Infrastructure\obj\Debug\net8.0\Ticketin.AB88AF20.Up2Date
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.Infrastructure\obj\Debug\net8.0\TicketingPlatform.Infrastructure.sourcelink.json

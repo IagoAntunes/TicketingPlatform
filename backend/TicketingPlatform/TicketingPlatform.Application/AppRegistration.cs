@@ -21,6 +21,7 @@ namespace TicketingPlatform.Application
             });
             services.AddScoped<IJwtService, JwtService>();
             services.AddScoped<IAuthService, AuthService>();
+            services.AddScoped<ITicketService, TicketService>();
             services.AddScoped<IRoleService, RoleService>();
 
 

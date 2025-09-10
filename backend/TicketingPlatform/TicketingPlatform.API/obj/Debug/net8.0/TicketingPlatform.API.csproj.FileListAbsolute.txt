@@ -72,3 +72,4 @@ C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPl
 C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
 C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\iagoferreira\projetos\TicketingPlatform\backend\TicketingPlatform\TicketingPlatform.API\obj\Debug\net8.0\TicketingPlatform.API.sourcelink.json

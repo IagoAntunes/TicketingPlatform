@@ -1,0 +1,46 @@
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using System.IdentityModel.Tokens.Jwt;
+using System.Security.Claims;
+using TicketingPlatform.Application.Requests;
+using TicketingPlatform.Application.Services.Interface;
+using TicketingPlatform.Core.Utils;
+
+namespace TicketingPlatform.API.Controllers
+{
+    [Authorize]
+    [Route("api/[controller]")]
+    [ApiController]
+    public class TicketController : ControllerBase
+    {
+        private readonly ITicketService service;
+
+        public TicketController(ITicketService service)
+        {
+            this.service = service;
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> GetAll()
+        {
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            var result = await service.GetAll(userId);
+            return result.ToActionResult();
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> Create([FromBody] CreateTicketRequest request)
+        {
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if(userId == null)
+            {
+                return Unauthorized();
+            }
+
+            var result = await service.CreateTicketAsync(request,userId);
+            return result.ToActionResult();
+        }
+
+    }
+}

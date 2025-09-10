@@ -9,6 +9,9 @@ namespace TicketingPlatform.Application.Mapping
         public EntityToDtoMapper()
         {
             CreateMap<RegisterUserDto, UserEntity>();
+            CreateMap<CreateTicketDto, TicketEntity>();
+            CreateMap<TicketDto, TicketEntity>().ReverseMap();
+            CreateMap<ServiceCategoryDto, ServiceCategoryEntity>().ReverseMap();
         }
     }
 }

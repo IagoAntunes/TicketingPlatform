@@ -6,6 +6,7 @@ import { AuthService } from '../../services/auth-service';
 import { ToastModule } from 'primeng/toast';
 import { NotificationService } from '../../../../../core/services/notificationService';
 import { MessageService } from 'primeng/api';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-login-component',
@@ -20,6 +21,7 @@ export class LoginComponent {
 
   private readonly authService = inject(AuthService);
   private readonly _notificationService = inject(NotificationService);
+  private readonly router = inject(Router);
   
   @Output() onChangedToCreateAccount = new EventEmitter<void>();
 
@@ -33,6 +35,7 @@ export class LoginComponent {
       next: (response) => {
         this.authService.saveToken(response.token);
         this._notificationService.success('Login realizado com sucesso!');
+        this.router.navigate(['/home']);
         console.log('Login successful!', response);
       },
       error: (error) => {

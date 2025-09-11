@@ -5,7 +5,7 @@ import { AuthPage } from "./features/auth/auth-page/auth-page";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, ButtonModule, AuthPage],
+  imports: [RouterOutlet, ButtonModule],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

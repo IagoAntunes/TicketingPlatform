@@ -3,11 +3,13 @@ import { AuthPage } from './features/auth/auth-page/auth-page';
 import { HomePage } from './features/home/home-page/home-page';
 import { authGuard } from '../core/auth.guard';
 import { loginGuard } from '../core/login.guard';
+import { TicketsComponent } from './features/home/components/tickets-component/tickets-component';
+import { TechniciansComponent } from './features/home/components/technicians-component/technicians-component';
 
 export const routes: Routes = [
     {
         path: '',
-        redirectTo: 'auth',
+        redirectTo: 'home',
         pathMatch: 'full'
     },
     {
@@ -20,7 +22,9 @@ export const routes: Routes = [
         component: HomePage,
         canActivate: [authGuard], 
         children: [
-            
+            { path: '', redirectTo: 'tickets', pathMatch: 'full' }, 
+            { path: 'tickets', component: TicketsComponent },
+            { path: 'technicians', component: TechniciansComponent },
         ]
     }
 ];

@@ -1,1 +1,23 @@
-<p>home-page works!</p>
+<div class="home-container">
+    <div class="menu">
+        <div class="menu-header">
+            <img src="ic_logo_dark.svg" alt="">
+            <div class="menu-header-text">
+                <span class="logo-text">HelpDesk</span>
+                <span class="user-role-text">ADMIN</span>
+            </div>
+        </div>
+        <div class="menu-items">
+            @for (item of menuItems; track item) {
+                <a class="menu-item" [routerLink]="item.routerLink" routerLinkActive="active-menu-item">
+                    <img src="{{item.icon}}" alt="">
+                    <span>{{ item.label }}</span>
+                </a>
+            }
+        </div>
+    </div>
+
+    <div class="content-area">
+        <router-outlet></router-outlet>
+    </div>
+</div>

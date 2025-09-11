@@ -1,1 +1,98 @@
-<p>tickets-component works!</p>
+<div class="tickets-content-container">
+    @if (!isEditing) {
+        <div class="list-tickets">
+            <h3>Chamados</h3>
+            <div class="table-container">
+                <p-table [value]="tickets" styleClass="table-teste">
+                <ng-template #header>
+                    <tr>
+                        <th>Atualizado em</th>
+                        <th>Id</th>
+                        <th>Titulo e Serviço</th>
+                        <th>Valor total</th>
+                        <th>Cliente</th>
+                        <th>Técnico</th>
+                        <th>Status</th>
+                        <th></th>
+                    </tr>
+                </ng-template>
+                <ng-template #body let-ticket>
+                    <tr>
+                        <td>{{ ticket.updatedAt | date: 'dd/MM/yyyy HH:mm' }}</td>
+                        <td class="ticket-id">{{ ticket.id }}</td>
+                        <td>
+                            <div class="title-and-category">
+                                <span class="ticket-title">{{ ticket.title }}</span>
+                                <span class="ticket-category">{{ ticket.serviceCategory.name }}</span>
+                            </div>
+
+                        </td>
+                        <td>{{ ticket.serviceCategory.price | currency: 'BRL' }}</td>
+                        <td>{{ ticket.userId }}</td>
+                        <td>{{ ticket.technical.name }}</td>
+                        <td>
+                            <div class="chip-status" [ngClass]="'status-' + ticket.status.toLowerCase()">
+                                @switch (ticket.status) {
+                                    @case ('OPEN') {
+                                        <i class="pi pi-question-circle"></i>
+                                    }
+                                    @case ('IN_PROGRESS') {
+                                        <i class="pi pi-clock"></i>
+                                    }
+                                    @case ('CLOSED') {
+                                        <i class="pi pi-check-circle"></i>
+                                    }
+                                }
+                                <span>
+                                    @switch (ticket.status) {
+                                    @case ('OPEN') {
+                                        Aberto
+                                    }
+                                    @case ('IN_PROGRESS') {
+                                        Em atendimento
+                                    }
+                                    @case ('CLOSED') {
+                                        Encerrado
+                                    }
+                                }
+                                </span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="btn-edit" (click)="onEditTicket(ticket)">
+                                <i class="pi pi-pencil"></i>
+                            </div>
+
+                        </td>
+                    </tr>
+                </ng-template>
+            </p-table>
+            </div>
+        </div>
+    }@else {
+        <div class="edit-ticket">
+            <div class="edit-ticket-top">
+                <div class="action-back" (click)="onBackToList()">
+                    <i class="pi pi-arrow-left"></i>
+                    <span>Voltar</span>
+                </div>
+                <div class="header">
+                    <h3>Chamado detalhado</h3>
+                    <div class="actions-status">
+                        <button pButton>
+                            <i class="pi pi-clock" pButtonIcon></i>
+                            <span pButtonLabel>Em atendimento</span>
+                        </button>
+                        <button pButton>
+                            <i class="pi pi-check-circle" pButtonIcon></i>
+                            <span pButtonLabel>Encerrado</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3>TESTE</h3>
+            </div>
+        </div>
+    }
+</div>

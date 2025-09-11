@@ -1,0 +1,160 @@
+.tickets-content-container{
+    height: 100%;
+    width: 100%;
+    padding: 20px 20px;
+
+
+    .list-tickets{
+        h3{
+            font-size: 24px;
+            color: #2E3DA3;
+            font-weight: bold;
+        }
+
+        .ticket-id{
+            font-weight: bold;
+        }
+
+        .title-and-category{
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            flex-direction: column;
+            margin-bottom: 20px;
+            
+            .ticket-title{
+                font-weight: bold;
+                font-size: 14px;
+            }
+
+            .ticket-category{
+                font-size: 13px;
+            }
+
+        }
+
+        .chip-status {
+            display: inline-flex; 
+            align-items: center;
+            padding: 8px 12px;
+            border-radius: 16px;
+            font-size: 12px;
+            font-weight: bold;
+            gap: 8px;
+
+            i {
+                font-size: 16px;
+                font-weight: bold;
+            }
+        }
+
+        .status-open {
+            background-color: rgba(204, 61, 106, 0.2); 
+            color: #CC3D6A;            
+        }
+
+        .status-in_progress {
+            background-color: rgba(53, 94, 197, 0.2);
+            color: #355EC5;
+        }
+
+        .status-closed {
+            background-color: rgba(80, 139, 38, 0.2);
+            color: #508B26;
+        }
+
+        .table-container{
+            border: 1px solid #E3E5E8;
+            border-radius: 10px;
+        }
+
+        .btn-edit{
+            background: #E3E5E8;
+            padding: 7px;
+            border-radius: 5px;
+            max-width: 30px;
+        }
+    }
+
+
+    
+    .edit-ticket{
+        display: flex;
+        flex-direction: column;
+
+        .edit-ticket-top{
+            .action-back{
+                flex-direction: row;
+                cursor: pointer;
+
+                i{
+                    font-size: 14px;
+                    color: #535964;
+                    margin-right: 8px;
+                }
+
+                span{
+                    font-size: 14px;
+                    color: #535964;
+                }
+
+            }
+
+            .header{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center; 
+
+                h3{
+                    font-size: 24px;
+                    color: #2E3DA3;
+                    font-weight: bold;
+                }
+
+                .actions-status {
+                    display: flex;
+                    gap: 12px;
+
+                    button{
+                        background-color: #E3E5E8;
+                        border: none;
+                        color: #1E2024;
+                        padding: 12px 16px;
+                    }
+                }
+            }
+        }
+
+
+
+    }
+
+
+}
+
+:host ::ng-deep .table-teste {
+
+    .p-datatable-thead > tr > th {
+        background-color: transparent; // Cor de fundo do cabeçalho
+        color: #858B99;            // Cor do texto do cabeçalho
+        font-size: 14px;           // Tamanho da fonte
+        font-weight: 600;          // Peso da fonte (semi-bold)
+        padding: 16px;
+    }
+
+    .p-datatable-tbody > tr {
+        background-color: transparent; // Fundo branco para as linhas
+        color: #212529;            // Cor do texto das linhas
+    }
+
+    .p-datatable-tbody > tr > td {
+        padding: 20px 16px;
+        border-color: #E3E5E8; // Cor da linha separadora
+        border-width: 0 0 1px 0; // Apenas a linha inferior, sem bordas laterais
+    }
+
+    .p-datatable-tbody > tr:hover {
+        background-color: #E3E5E8; 
+    }
+}

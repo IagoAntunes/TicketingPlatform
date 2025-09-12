@@ -31,6 +31,7 @@ namespace TicketingPlatform.API.Controllers
         }
 
         [HttpPost]
+        [Authorize(Roles = "ADMIN,CLIENT")]
         public async Task<IActionResult> Create([FromBody] CreateTicketRequest request)
         {
             var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
@@ -44,6 +45,7 @@ namespace TicketingPlatform.API.Controllers
         }
 
         [HttpPost("/updateStatus")]
+        [Authorize(Roles = "TECHNICAL")]
         public async Task<IActionResult> UpdateStatus([FromBody] UpdateTicketStatusRequest request)
         {
             var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);

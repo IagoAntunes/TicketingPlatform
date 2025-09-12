@@ -70,6 +70,13 @@ namespace TicketingPlatform.Application.Services.Implementation
             return ResultOfT<List<UserDto>>.Success(usersDto);  
         }
 
+        public async Task<ResultOfT<List<UserDto>>> GetClientsByIds(List<string> clientsIds)
+        {
+            var clients = await repository.GetClientsByIds(clientsIds);
+            var clientsDto = mapper.Map<List<UserDto>>(clients);
+            return ResultOfT<List<UserDto>>.Success(clientsDto);
+        }
+
         public async Task<ResultOfT<TechnicalDto>> GetTechnicianById(string technicianId)
         {
             var technician = await repository.GetTechnicianById(technicianId);

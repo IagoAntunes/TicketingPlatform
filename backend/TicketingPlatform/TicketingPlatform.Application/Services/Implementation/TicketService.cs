@@ -46,6 +46,10 @@ namespace TicketingPlatform.Application.Services.Implementation
             var technicians = await authService.GetTechniciansByIds(technicalIds);
             var techniciansDict = technicians.Value.ToDictionary(t => t.Id);
 
+            var clientsIds = ticketsEntity.Select(t => t.UserId).Distinct().ToList();
+            var clients = await authService.GetClientsByIds(clientsIds);
+            var clientsDict = clients.Value.ToDictionary(t => t.Id);
+
             var serviceIds = ticketsEntity.Select(t => t.ServiceCategoryId).Where(id => id != null).Distinct().ToList();
             var services = await serviceCategoryRepository.GetServicesByIds(serviceIds);
             var servicesDict = services.ToDictionary(s => s.Id);
@@ -56,6 +60,10 @@ namespace TicketingPlatform.Application.Services.Implementation
                 if (ticket.TechnicalId != null && techniciansDict.TryGetValue(ticket.TechnicalId, out var technician))
                 {
                     ticket.Technical = technician;
+                }
+                if (ticket.UserId != null && clientsDict.TryGetValue(ticket.UserId, out var user))
+                {
+                    ticket.User = user;
                 }
                 if (ticket.ServiceCategoryId != null && servicesDict.TryGetValue(ticket.ServiceCategoryId, out var service))
                 {
@@ -79,7 +87,7 @@ namespace TicketingPlatform.Application.Services.Implementation
                 var ticketDto = mapper.Map<CreateTicketDto>(request);
                 ticketDto.UserId = userId;
                 ticketDto.TechnicalId = technicians.Value.First().Id;
-                ticketDto.Status = "open";
+                ticketDto.Status = "OPEN";
                 ticketDto.CreatedAt = DateTime.Now;
                 ticketDto.UpdatedAt = DateTime.Now;
                 var ticketEntity = mapper.Map<TicketEntity>(ticketDto);

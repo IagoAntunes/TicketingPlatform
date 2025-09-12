@@ -54,6 +54,14 @@ namespace TicketingPlatform.API.Controllers
         }
 
         [Authorize(Roles = "ADMIN")]
+        [HttpGet("/technicians")]
+        public async Task<IActionResult> GetTechnicians()
+        {
+            var result = await authService.GetTechnicians();
+            return result.ToActionResult();
+        }
+
+        [Authorize(Roles = "ADMIN")]
         [HttpDelete("/client/{id}")]
         public async Task<IActionResult> DeleteClient([FromRoute] string id)
         {

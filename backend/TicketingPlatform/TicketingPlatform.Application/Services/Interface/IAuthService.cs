@@ -14,6 +14,7 @@ namespace TicketingPlatform.Application.Services.Interface
         public Task<ResultOfT<List<UserDto>>> GetClients();
         public Task<ResultOfT<List<TechnicalDto>>> GetTechnicians();
         public Task<ResultOfT<List<TechnicalDto>>> GetTechniciansByIds(List<string> technicalIds);
+        public Task<ResultOfT<List<UserDto>>> GetClientsByIds(List<string> clientsIds);
         public Task<ResultOfT<TechnicalDto>> GetTechnicianById(string technicianId);
         public Task<ResultBase> DeleteClient(string userId);
         public Task<ResultBase> DeleteTechnical(string technicalId);

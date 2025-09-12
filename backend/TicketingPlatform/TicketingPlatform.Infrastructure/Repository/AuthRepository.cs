@@ -45,6 +45,15 @@ namespace TicketingPlatform.Infrastructure.Repository
             }
         }
 
+        public async Task<List<UserEntity>> GetClientsByIds(List<string> clientsIds)
+        {
+            var filter = Builders<UserEntity>.Filter.In(t => t.Id, clientsIds);
+
+            var clients = await _usersCollection.Find(filter).ToListAsync();
+
+            return clients;
+        }
+
         public async Task<List<TechnicalEntity>> GetTechnicals(string roleId)
         {
             var technicalCollection = _usersCollection.Database.GetCollection<TechnicalEntity>(_usersCollection.CollectionNamespace.CollectionName);

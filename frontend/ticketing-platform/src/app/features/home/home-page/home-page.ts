@@ -31,6 +31,7 @@ export class HomePage {
 
   allMenuItems: MenuItem[] = [
     { label: 'Chamados', routerLink: '/home/tickets', roles: ['ADMIN','TECHNICAL','CLIENT'], icon: 'ic_tickets.svg' },
+    { label: 'Criar chamado', routerLink: '/home/create-ticket', roles: ['ADMIN','CLIENT'], icon: 'ic_new_ticket.svg' },
     { label: 'Técnicos', routerLink: '/home/technicians', roles: ['ADMIN'], icon: 'ic_technicians.svg' },
     { label: 'Clientes', routerLink: '/home/clients', roles: ['ADMIN'], icon: 'ic_clients.svg' },
     { label: 'Serviços', routerLink: '/home/services', roles: ['ADMIN'], icon: 'ic_service.svg' },

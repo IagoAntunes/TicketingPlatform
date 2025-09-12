@@ -7,9 +7,10 @@ import { CommonModule, SlicePipe } from '@angular/common';
 import { NotificationService } from '../../../../../core/services/notificationService';
 import { FormsModule } from '@angular/forms';
 import { InputTextModule } from 'primeng/inputtext';
+
 @Component({
   selector: 'app-technicians-component',
-  imports: [TableModule, ButtonModule, SlicePipe, FormsModule,FormsModule, InputTextModule,CommonModule],
+  imports: [TableModule, ButtonModule, SlicePipe, FormsModule, InputTextModule, CommonModule],
   templateUrl: './technicians-component.html',
   styleUrl: './technicians-component.scss'
 })

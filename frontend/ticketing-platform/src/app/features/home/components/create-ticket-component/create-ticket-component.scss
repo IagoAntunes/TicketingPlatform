@@ -1,0 +1,136 @@
+.create-ticket{
+    height: 100%;
+    width: 100%;
+    padding: 20px 20px;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto; 
+
+    .create-ticket-content{
+        display: flex;
+        flex-direction: row;
+        gap: 12px;
+
+        label{
+            color: #535964;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 6px;
+            margin-top: 12px;
+        }
+
+        .ticket-info{
+            flex: 2;
+            padding: 24px;
+            border-radius: 10px;
+            border: 1px solid #E3E5E8;
+
+            h3{
+                color: #1E2024;
+                font-size: 16px;
+                margin-bottom: 0px
+            }
+
+            .subtitle-text{
+                font-size: 14px;
+                color: #535964;
+                margin-bottom: 24px;
+            }
+
+            .field-title{
+                display: flex;
+                flex-direction: column;
+            }
+            
+
+            .field-description{
+                display: flex;
+                flex-direction: column;
+            }
+
+            input{
+                background: transparent;
+            }
+
+            .select-service{
+                display: flex;
+                flex-direction: column;
+            }
+
+        }
+        .ticket-service-info{
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 24px;
+            border-radius: 10px;
+            border: 1px solid #E3E5E8;
+
+            .title-label{
+                color: #1E2024;
+                font-size: 16px;
+                font-weight: bold;
+                margin-bottom: 0px
+            }
+
+            .subtitle-text{
+                color: #535964;
+                font-size: 12px;
+            }
+
+            .technical-info{
+                margin-bottom: 20px;
+
+                .technical-name{
+                    font-size: 14px;
+                    color: #1E2024;
+                }
+
+                .technical-email{
+                    font-size: 12px;
+                    color: #535964;
+                }
+            }
+
+            .base-price{
+                display: flex;
+                flex-direction: column;
+                margin-top: 6px;
+
+                span{
+                    font-size: 20px;
+                    color: #1E2024;
+                    font-weight: bold;
+                }
+            }
+
+            .info-service{
+                font-size: 12px;
+                color: #535964;
+                margin-top: 12px;
+                margin-bottom: 12px;
+            }
+
+
+
+            button {
+                background: #1E2024;
+                margin-top: 20px;
+                border: none;
+                padding: 14px;
+
+                span{
+                    color: white;
+                }
+
+            }
+
+        }
+
+        }
+}
+
+.divider{
+    border-top: 1px solid #E3E5E8;
+    margin: 12px 0;
+}

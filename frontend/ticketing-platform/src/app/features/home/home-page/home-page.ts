@@ -30,9 +30,9 @@ export class HomePage {
   protected isDialogMenuVisible = false;
 
   allMenuItems: MenuItem[] = [
-    { label: 'Chamados', routerLink: '/home/tickets', roles: ['ADMIN'], icon: 'ic_tickets.svg' },
-    { label: 'Técnicos', routerLink: '/home/technicians', roles: ['ADMIN', 'TECHNICAL'], icon: 'ic_technicians.svg' },
-    { label: 'Clientes', routerLink: '/home/clients', roles: ['ADMIN', 'CLIENT'], icon: 'ic_clients.svg' },
+    { label: 'Chamados', routerLink: '/home/tickets', roles: ['ADMIN','TECHNICAL','CLIENT'], icon: 'ic_tickets.svg' },
+    { label: 'Técnicos', routerLink: '/home/technicians', roles: ['ADMIN'], icon: 'ic_technicians.svg' },
+    { label: 'Clientes', routerLink: '/home/clients', roles: ['ADMIN'], icon: 'ic_clients.svg' },
     { label: 'Serviços', routerLink: '/home/services', roles: ['ADMIN'], icon: 'ic_service.svg' },
   ];
 

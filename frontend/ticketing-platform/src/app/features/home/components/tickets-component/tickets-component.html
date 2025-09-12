@@ -16,10 +16,10 @@
                         <th></th>
                     </tr>
                 </ng-template>
-                <ng-template #body let-ticket>
+                <ng-template #body let-ticket let-rowIndex="rowIndex">
                     <tr>
                         <td>{{ ticket.updatedAt | date: 'dd/MM/yyyy HH:mm' }}</td>
-                        <td class="ticket-id">{{ ticket.id }}</td>
+                        <td class="ticket-id">{{ rowIndex + 1 }}</td>
                         <td>
                             <div class="title-and-category">
                                 <span class="ticket-title">{{ ticket.title }}</span>
@@ -28,7 +28,7 @@
 
                         </td>
                         <td>{{ ticket.serviceCategory.price | currency: 'BRL' }}</td>
-                        <td>{{ ticket.userId }}</td>
+                        <td>{{ ticket.user.name }}</td>
                         <td>{{ ticket.technical.name }}</td>
                         <td>
                             <div class="chip-status" [ngClass]="'status-' + ticket.status.toLowerCase()">
@@ -60,7 +60,7 @@
                         </td>
                         <td>
                             <div class="btn-edit" (click)="onEditTicket(ticket)">
-                                <i class="pi pi-pencil"></i>
+                                <i class="pi pi-eye"></i>
                             </div>
 
                         </td>
@@ -141,8 +141,7 @@
                     </div>
 
                     <span class="title-label">Cliente</span>
-                    <div class="content-label">{{selectedTicket!.userId}}</div>
-
+                    <div class="content-label">{{selectedTicket!.user.name}}</div>
 
                 </div>
                 <div class="ticket-service-info">

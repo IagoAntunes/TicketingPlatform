@@ -6,7 +6,7 @@ export interface TicketModel {
     description: string;
     serviceCategoryId: string;
     serviceCategory: ServiceCategoryModel;
-    userId: string;
+    user: UserModel;
     technicalId: string;
     technical: TechnicalModel;
     status: string;
@@ -18,5 +18,9 @@ export interface ServiceCategoryModel {
     name: string;
     price: number;
     status: boolean;
+}
+
+export interface UserModel{
+    name:string
 }
 

@@ -5,6 +5,8 @@ import { authGuard } from '../core/auth.guard';
 import { loginGuard } from '../core/login.guard';
 import { TicketsComponent } from './features/home/components/tickets-component/tickets-component';
 import { TechniciansComponent } from './features/home/components/technicians-component/technicians-component';
+import { ClientsComponent } from './features/home/components/clients-component/clients-component';
+import { ServicesComponent } from './features/home/components/services-component/services-component';
 
 export const routes: Routes = [
     {
@@ -25,6 +27,8 @@ export const routes: Routes = [
             { path: '', redirectTo: 'tickets', pathMatch: 'full' }, 
             { path: 'tickets', component: TicketsComponent },
             { path: 'technicians', component: TechniciansComponent },
+            { path: 'clients', component: ClientsComponent },
+            { path: 'services', component: ServicesComponent },
         ]
     }
 ];

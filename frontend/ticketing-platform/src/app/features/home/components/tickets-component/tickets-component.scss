@@ -2,7 +2,9 @@
     height: 100%;
     width: 100%;
     padding: 20px 20px;
-
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto; 
 
     .list-tickets{
         h3{
@@ -17,10 +19,8 @@
 
         .title-and-category{
             display: flex;
-            justify-content: space-between;
             align-items: start;
             flex-direction: column;
-            margin-bottom: 20px;
             
             .ticket-title{
                 font-weight: bold;
@@ -83,6 +83,9 @@
         flex-direction: column;
 
         .edit-ticket-top{
+
+            margin-bottom: 24px;
+
             .action-back{
                 flex-direction: row;
                 cursor: pointer;
@@ -122,13 +125,153 @@
                         color: #1E2024;
                         padding: 12px 16px;
                     }
+
+                    .btn-in_progress {
+                        background-color: #1E2024;
+                        color: white;
+                    }
+
+                    .btn-closed {
+                        background-color: #1E2024;
+                        color: white;
+                    }
                 }
             }
         }
 
+        .edit-ticket-content{
+            display: flex;
+            flex-direction: row;
+            gap: 12px;
 
+            .ticket-info{
+                flex: 2;
+                padding: 24px;
+                border-radius: 10px;
+                border: 1px solid #E3E5E8;
+
+                .top{
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    .chip-status {
+                        display: inline-flex; 
+                        align-items: center;
+                        padding: 8px 12px;
+                        border-radius: 16px;
+                        font-size: 12px;
+                        font-weight: bold;
+                        gap: 8px;
+
+                        i {
+                            font-size: 16px;
+                            font-weight: bold;
+                        }
+                    }
+
+                    .status-open {
+                        background-color: rgba(204, 61, 106, 0.2); 
+                        color: #CC3D6A;            
+                    }
+
+                    .status-in_progress {
+                        background-color: rgba(53, 94, 197, 0.2);
+                        color: #355EC5;
+                    }
+
+                    .status-closed {
+                        background-color: rgba(80, 139, 38, 0.2);
+                        color: #508B26;
+                    }
+
+                }
+
+                h3{
+                    color: #1E2024;
+                    font-size: 16px;
+                }
+
+                .title-label{
+                    color: #858B99;
+                    font-size: 12px;
+                    font-weight: bold;
+                }
+                .content-label{
+                    font-size: 14px;
+                    color: #1E2024;
+                    margin-bottom: 16px;
+                }
+
+                .ticket-dates{
+                    display: flex;
+                    flex-direction: row;
+                    gap: 16px;
+
+                }
+
+            }
+            .ticket-service-info{
+                flex: 1;
+                padding: 24px;
+                border-radius: 10px;
+                border: 1px solid #E3E5E8;
+
+                .title-label{
+                    color: #858B99;
+                    font-size: 14px;
+                    font-weight: bold;
+                }
+
+                .technical-info{
+                    margin-bottom: 20px;
+
+                    .technical-name{
+                        font-size: 14px;
+                        color: #1E2024;
+                    }
+
+                    .technical-email{
+                        font-size: 12px;
+                        color: #535964;
+                    }
+                }
+
+                .base-price{
+                    display: flex;
+                    justify-content: space-between; 
+                    margin-top: 6px;
+
+                    span{
+                        font-size: 14px;
+                    }
+                }
+
+                .divider{
+                    border-top: 1px solid #E3E5E8;
+                    margin: 12px 0;
+                }
+
+                .total-price{
+                    display: flex;
+                    justify-content: space-between;
+                    margin-top: 8px;
+                    font-weight: bold;
+
+                    span{
+                        font-size: 16px;
+                    }
+                }
+
+            }
+
+        }
 
     }
+
+
+
 
 
 }

@@ -1,3 +1,5 @@
+import { TechnicalModel } from "./technical.model";
+
 export interface TicketModel {
     id: string;
     title: string;
@@ -18,11 +20,3 @@ export interface ServiceCategoryModel {
     status: boolean;
 }
 
-export interface TechnicalModel{
-    id: string;
-    name: string;
-    email: string;
-    createdAt: Date;
-    updatedAt: Date;
-    schedules: string[];
-}

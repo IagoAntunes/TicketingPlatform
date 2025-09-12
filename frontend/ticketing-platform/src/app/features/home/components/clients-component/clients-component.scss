@@ -1,0 +1,63 @@
+.clients-content-container{
+    height: 100%;
+    width: 100%;
+    padding: 20px 20px;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto; 
+
+    .list-clients{
+
+        h3{
+            font-size: 24px;
+            color: #2E3DA3;
+            font-weight: bold;
+        }
+
+        .table-container{
+            border: 1px solid #E3E5E8;
+            border-radius: 10px;
+
+            .client-name{
+                font-weight: bold;
+            }
+
+        }
+
+        .btn-delete{
+            background: #E3E5E8;
+            padding: 7px;
+            border-radius: 5px;
+            max-width: 30px;
+            cursor: pointer;
+        }
+    }
+
+}
+
+
+:host ::ng-deep .table-teste {
+
+    .p-datatable-thead > tr > th {
+        background-color: transparent; // Cor de fundo do cabeçalho
+        color: #858B99;            // Cor do texto do cabeçalho
+        font-size: 14px;           // Tamanho da fonte
+        font-weight: 600;          // Peso da fonte (semi-bold)
+        padding: 16px;
+    }
+
+    .p-datatable-tbody > tr {
+        background-color: transparent; // Fundo branco para as linhas
+        color: #212529;            // Cor do texto das linhas
+    }
+
+    .p-datatable-tbody > tr > td {
+        padding: 20px 16px;
+        border-color: #E3E5E8; // Cor da linha separadora
+        border-width: 0 0 1px 0; // Apenas a linha inferior, sem bordas laterais
+    }
+
+    .p-datatable-tbody > tr:hover {
+        background-color: #E3E5E8; 
+    }
+}

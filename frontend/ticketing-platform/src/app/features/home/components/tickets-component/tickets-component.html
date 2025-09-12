@@ -79,19 +79,89 @@
                 <div class="header">
                     <h3>Chamado detalhado</h3>
                     <div class="actions-status">
-                        <button pButton>
+                        <button pButton [ngClass]="'btn-' + selectedTicket!.status.toLowerCase()">
                             <i class="pi pi-clock" pButtonIcon></i>
                             <span pButtonLabel>Em atendimento</span>
                         </button>
-                        <button pButton>
+                        <button pButton [ngClass]="'btn-' + selectedTicket!.status.toLowerCase()">
                             <i class="pi pi-check-circle" pButtonIcon></i>
                             <span pButtonLabel>Encerrado</span>
                         </button>
                     </div>
                 </div>
             </div>
-            <div>
-                <h3>TESTE</h3>
+            <div class="edit-ticket-content">
+                <div class="ticket-info">
+                    <div class="top">
+                        <span>{{selectedTicket!.id}}</span>
+                        <div class="chip-status" [ngClass]="'status-' + selectedTicket!.status.toLowerCase()">
+                            @switch (selectedTicket!.status) {
+                                @case ('OPEN') {
+                                    <i class="pi pi-question-circle"></i>
+                                }
+                                @case ('IN_PROGRESS') {
+                                    <i class="pi pi-clock"></i>
+                                }
+                                @case ('CLOSED') {
+                                    <i class="pi pi-check-circle"></i>
+                                }
+                            }
+                            <span>
+                                @switch (selectedTicket!.status) {
+                                @case ('OPEN') {
+                                    Aberto
+                                }
+                                @case ('IN_PROGRESS') {
+                                    Em atendimento
+                                }
+                                @case ('CLOSED') {
+                                    Encerrado
+                                }
+                            }
+                            </span>
+                        </div>
+                    </div>
+                    <h3>{{selectedTicket!.title}}</h3>
+                    
+                    <span class="title-label">Descrição</span>
+                    <div class="content-label">{{selectedTicket!.description}}</div>
+
+                    <span class="title-label">Categoria</span>
+                    <div class="content-label">{{selectedTicket!.serviceCategory.name}}</div>
+
+                    <div class="ticket-dates">
+                        <div class="date-item">
+                            <span class="title-label">Criado em</span>
+                            <div class="content-label">{{ selectedTicket!.createdAt | date: 'dd/MM/yyyy HH:mm' }}</div>
+                        </div>
+                        <div class="date-item">
+                            <span class="title-label">Atualizado em</span>
+                            <div class="content-label">{{ selectedTicket!.updatedAt | date: 'dd/MM/yyyy HH:mm' }}</div>
+                        </div>
+                    </div>
+
+                    <span class="title-label">Cliente</span>
+                    <div class="content-label">{{selectedTicket!.userId}}</div>
+
+
+                </div>
+                <div class="ticket-service-info">
+                    <h3 class="title-label">Técnico responsável</h3>
+                    <div class="technical-info">
+                        <span class="technical-name">{{selectedTicket!.technical.name}}</span>
+                        <span class="technical-email">{{selectedTicket!.technical.email}}</span>
+                    </div>
+                    <span class="title-label">Valores</span>
+                    <div class="base-price">
+                        <span>Preço base</span>
+                        <span>{{selectedTicket!.serviceCategory.price | currency: 'BRL'}}</span>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="total-price">
+                        <span>Total</span>
+                        <span>{{selectedTicket!.serviceCategory.price | currency: 'BRL'}}</span>
+                    </div>
+                </div>
             </div>
         </div>
     }

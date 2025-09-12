@@ -1,0 +1,63 @@
+<p-dialog class="p-dialog" header="Cadastro de serviço." [modal]="true" [(visible)]="displayDialog" [style]="{ width: '25rem' }">
+    <div class="input-title">
+        <label for="title">Título</label>
+        <input id="title" type="text" placeholder="Nome do serviço" pInputText [(ngModel)]="title" />
+    </div>
+    <div class="input-price">
+        <label for="price">Preço</label>
+        <input id="price" type="number" placeholder="R\$ 0,00" pInputText [(ngModel)]="price" />
+    </div>
+    <button pButton (click)="saveService()" [disabled]="!title || !price">
+        <span pButtonLabel>Salvar</span>
+    </button>
+</p-dialog>
+
+<div class="services-content-container">
+    <div class="list-services">
+        <div class="header">
+            <h3>Serviços</h3>
+            <button pButton (click)="showDialog()">
+                <i class="pi pi-plus" pButtonIcon></i>
+                <span pButtonLabel>Novo</span>
+            </button>
+        </div>
+        <div class="table-container">
+            <p-table [value]="services" styleClass="table-teste">
+                <ng-template #header>
+                    <tr>
+                        <th>Título</th>
+                        <th>Valor</th>
+                        <th>Status</th>
+                        <th></th>
+                    </tr>
+                </ng-template>
+                <ng-template #body let-service>
+                    <tr>
+                        <td class="service-name">{{ service.name}}</td>
+                        <td>{{ service.price | currency: 'BRL'}}</td>
+                        <td>
+                            @if (service.status) {
+                                <div class="chip-status active">
+                                    Ativo
+                                </div>
+                            }@else{
+                                <div class="chip-status inactive">
+                                    Inativo
+                                </div>
+                            }
+                        
+                        </td>
+                        <td>
+                            <div (click)="onChangeStatusService(service)" class="btn-action-status">
+                                <i class="{{service.status ? 'pi pi-ban' : 'pi pi-check-circle'}}" pButtonIcon></i>
+                                <span class="text-action-status">
+                                    {{service.status ? "Desativar" : "Ativar"}}
+                                </span>
+                            </div>
+                        </td>
+                    </tr>
+                </ng-template>
+            </p-table>
+        </div>
+    </div>
+</div>

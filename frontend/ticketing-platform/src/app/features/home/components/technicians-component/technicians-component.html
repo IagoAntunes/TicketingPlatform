@@ -1,1 +1,137 @@
-<p>technicians-component works!</p>
+<div class="technicians-content-container">
+    @if (!isAdding) {
+        <div class="list-technicians">
+            <div class="header">
+                <h3>Técnicos</h3>
+                <button pButton (click)="onCreateTechnical()">
+                    <i class="pi pi-plus" pButtonIcon></i>
+                    <span pButtonLabel>Novo</span>
+                </button>
+            </div>
+            <div class="table-container">
+                <p-table [value]="technicals" styleClass="table-teste">
+                    <ng-template #header>
+                        <tr>
+                            <th>Nome</th>
+                            <th>E-mail</th>
+                            <th>Disponibilidade</th>
+                            <th></th>
+                        </tr>
+                    </ng-template>
+                    <ng-template #body let-technical>
+                        <tr>
+                            <td>{{ technical.name}}</td>
+                            <td>{{ technical.email }}</td>
+                            <td>
+                                <div class="list-schedules">
+                                    @for (item of technical.schedules | slice:0:4; track $index) {
+                                        <div class="schedule-item">
+                                            <span>{{item}}</span>
+                                        </div>
+                                    }
+                                    @if (technical.schedules.length > 4) {
+                                        <div class="schedule-item schedule-item-more">
+                                            <span>+{{ technical.schedules.length - 4 }}</span>
+                                        </div>
+                                    }
+                                </div>
+                            </td>
+                            <td>
+                                <div class="btn-delete" (click)="onDeleteTechnical(technical)">
+                                    <i class="pi pi-trash"></i>
+                                </div>
+                            </td>
+                        </tr>
+                    </ng-template>
+                </p-table>
+            </div>
+        </div>
+    }@else {
+        <div class="add-technical">
+            <div class="add-technical-top">
+                <div class="action-back" (click)="onBackToList()">
+                    <i class="pi pi-arrow-left"></i>
+                    <span>Voltar</span>
+                </div>
+                <div class="header">
+                    <h3>Chamado detalhado</h3>
+                    <div class="actions-status">
+                        <button pButton class="btn-cancel" (click)="onBackToList()">
+                            <span pButtonLabel>Cancelar</span>
+                        </button>
+                        <button pButton class="btn-save" [disabled]="!name || !email || !password || selectedSchedules.length === 0" (click)="onSaveTechnical()">
+                            <span pButtonLabel>Salvar</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="add-technical-content">
+                <div class="technical-info">
+                    <h3>Dados pessoais</h3>
+                    <span>Defina as informações do perfil de técnico</span>
+
+                    <div class="field-name">
+                        <label for="name">NOME</label>
+                        <input type="text" placeholder="Nome completo" pInputText [(ngModel)]="name" name="name" required />
+                    </div>
+
+                    <div class="field-email">
+                        <label for="email">E-MAIL</label>
+                        <input type="text" placeholder="exemplo@mail.com" pInputText [(ngModel)]="email" name="email" required />
+                    </div>
+
+                    <div class="field-password">
+                        <label for="password">SENHA</label>
+                        <input type="text" placeholder="Digite a senha de acesso" pInputText [(ngModel)]="password" name="password" required />
+                    </div>
+
+
+                </div>
+                <div class="technical-schedules">
+                    <h3 class="title-label">Horários de atendimento</h3>
+                    <span class="subtitle-label">Selecione os horários de disponibilidade do técnico para atendimento</span>
+
+                    <div class="schedule-period">
+                        <label>MANHÃ</label>
+                        <div class="schedule-items-container">
+                            @for (item of morningSchedules; track $index) {
+                                <div 
+                                    class="schedule-item" 
+                                    (click)="selectSchedule(item)"
+                                    [ngClass]="{'schedule-item-selected': selectedSchedules.includes(item)}">
+                                    <span>{{item}}</span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                    <div class="schedule-period">
+                        <label>TARDE</label>
+                        <div class="schedule-items-container">
+                            @for (item of afternoonSchedules; track $index) {
+                                <div 
+                                    class="schedule-item" 
+                                    (click)="selectSchedule(item)"
+                                    [ngClass]="{'schedule-item-selected': selectedSchedules.includes(item)}">
+                                    <span>{{item}}</span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                    <div class="schedule-period">
+                        <label>NOITE</label>
+                        <div class="schedule-items-container">
+                            @for (item of nightSchedules; track $index) {
+                                <div 
+                                    class="schedule-item" 
+                                    (click)="selectSchedule(item)"
+                                    [ngClass]="{'schedule-item-selected': selectedSchedules.includes(item)}">
+                                    <span>{{item}}</span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

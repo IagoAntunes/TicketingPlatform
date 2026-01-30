@@ -51,7 +51,7 @@ namespace TicketingPlatform.Infrastructure.Repository
         {
             try
             {
-                var ticket = await _ticketsCollections.Find(t => t.Id == ticketId && t.UserId == userId).FirstOrDefaultAsync();
+                var ticket = await _ticketsCollections.Find(t => t.Id == ticketId && t.TechnicalId == userId).FirstOrDefaultAsync();
                 if (ticket != null)
                 {
                     ticket.Status = status;

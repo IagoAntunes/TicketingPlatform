@@ -7,7 +7,6 @@ using TicketingPlatform.Core.Utils;
 
 namespace TicketingPlatform.API.Controllers
 {
-    [Authorize(Roles = "ADMIN")]
     [Route("api/[controller]")]
     [ApiController]
     public class ServiceCategoryController : ControllerBase
@@ -22,6 +21,7 @@ namespace TicketingPlatform.API.Controllers
         }
 
         [HttpPost]
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> Create([FromBody] CreateServiceCategoryRequest request)
         {
             var result = await service.CreateService(request);
@@ -31,6 +31,7 @@ namespace TicketingPlatform.API.Controllers
 
 
         [HttpGet]
+        [Authorize(Roles = "ADMIN,CLIENT")]
         public async Task<IActionResult> GetAll()
         {
             var result = await service.GetServices();
@@ -39,6 +40,7 @@ namespace TicketingPlatform.API.Controllers
         }
 
         [HttpDelete("{id}")]
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> Delete([FromRoute] string id)
         {
             var result = await service.DeleteService(id);
@@ -47,6 +49,7 @@ namespace TicketingPlatform.API.Controllers
         }
 
         [HttpPost("/changeStatus/{id}")]
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> UpdateStatus([FromRoute] string id)
         {
             var result = await service.ChangeStatus(id);

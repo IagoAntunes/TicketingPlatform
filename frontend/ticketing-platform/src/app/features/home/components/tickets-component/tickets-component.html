@@ -2,72 +2,184 @@
     @if (!isEditing) {
         <div class="list-tickets">
             <h3>Chamados</h3>
-            <div class="table-container">
-                <p-table [value]="tickets" styleClass="table-teste">
-                <ng-template #header>
-                    <tr>
-                        <th>Atualizado em</th>
-                        <th>Id</th>
-                        <th>Titulo e Serviço</th>
-                        <th>Valor total</th>
-                        <th>Cliente</th>
-                        <th>Técnico</th>
-                        <th>Status</th>
-                        <th></th>
-                    </tr>
-                </ng-template>
-                <ng-template #body let-ticket let-rowIndex="rowIndex">
-                    <tr>
-                        <td>{{ ticket.updatedAt | date: 'dd/MM/yyyy HH:mm' }}</td>
-                        <td class="ticket-id">{{ rowIndex + 1 }}</td>
-                        <td>
-                            <div class="title-and-category">
-                                <span class="ticket-title">{{ ticket.title }}</span>
-                                <span class="ticket-category">{{ ticket.serviceCategory.name }}</span>
-                            </div>
+            @if (!isTechnical) {
+                <div class="table-container">
+                    <p-table [value]="tickets" styleClass="table-teste">
+                        <ng-template #header>
+                            <tr>
+                                <th>Atualizado em</th>
+                                <th>Id</th>
+                                <th>Titulo e Serviço</th>
+                                <th>Valor total</th>
+                                <th>Cliente</th>
+                                <th>Técnico</th>
+                                <th>Status</th>
+                                <th></th>
+                            </tr>
+                        </ng-template>
+                        <ng-template #body let-ticket let-rowIndex="rowIndex">
+                            <tr>
+                                <td>{{ ticket.updatedAt | date: 'dd/MM/yyyy HH:mm' }}</td>
+                                <td class="ticket-id">{{ rowIndex + 1 }}</td>
+                                <td>
+                                    <div class="title-and-category">
+                                        <span class="ticket-title">{{ ticket.title }}</span>
+                                        <span class="ticket-category">{{ ticket.serviceCategory.name }}</span>
+                                    </div>
 
-                        </td>
-                        <td>{{ ticket.serviceCategory.price | currency: 'BRL' }}</td>
-                        <td>{{ ticket.user.name }}</td>
-                        <td>{{ ticket.technical.name }}</td>
-                        <td>
-                            <div class="chip-status" [ngClass]="'status-' + ticket.status.toLowerCase()">
-                                @switch (ticket.status) {
-                                    @case ('OPEN') {
-                                        <i class="pi pi-question-circle"></i>
-                                    }
-                                    @case ('IN_PROGRESS') {
-                                        <i class="pi pi-clock"></i>
-                                    }
-                                    @case ('CLOSED') {
+                                </td>
+                                <td>{{ ticket.serviceCategory.price | currency: 'BRL' }}</td>
+                                <td>{{ ticket.user.name }}</td>
+                                <td>{{ ticket.technical.name }}</td>
+                                <td>
+                                    <div class="chip-status" [ngClass]="'status-' + ticket.status.toLowerCase()">
+                                        @switch (ticket.status) {
+                                            @case ('OPEN') {
+                                                <i class="pi pi-question-circle"></i>
+                                            }
+                                            @case ('IN_PROGRESS') {
+                                                <i class="pi pi-clock"></i>
+                                            }
+                                            @case ('CLOSED') {
+                                                <i class="pi pi-check-circle"></i>
+                                            }
+                                        }
+                                        <span>
+                                            @switch (ticket.status) {
+                                            @case ('OPEN') {
+                                                Aberto
+                                            }
+                                            @case ('IN_PROGRESS') {
+                                                Em atendimento
+                                            }
+                                            @case ('CLOSED') {
+                                                Encerrado
+                                            }
+                                        }
+                                        </span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="btn-edit" (click)="onEditTicket(ticket)">
+                                        <i class="pi pi-eye"></i>
+                                    </div>
+
+                                </td>
+                            </tr>
+                        </ng-template>
+                    </p-table>
+                </div>
+            }@else{
+                @if (inProgressTickets.length > 0) {
+                    <div class="chip-status" [ngClass]="'status-in_progress'">
+                        <i class="pi pi-clock"></i>
+                        <span>
+                            Em atendimento
+                        </span>
+                    </div>
+                }   
+                <div class="grid-tickets">
+                    @for (item of inProgressTickets; track $index) {
+                        <div class="card-ticket">
+                            <div class="ticket-header">
+                                <span>#{{ $index + 1 }}</span>
+                                <div class="ticket-actions">
+                                    <div class="btn-edit" (click)="onEditTicket(item)" >
+                                        <i class="pi pi-eye"></i>
+                                    </div>
+                                    <button pButton class="btn-done" (click)="updateTicketStatus(item)">
                                         <i class="pi pi-check-circle"></i>
-                                    }
-                                }
-                                <span>
-                                    @switch (ticket.status) {
-                                    @case ('OPEN') {
-                                        Aberto
-                                    }
-                                    @case ('IN_PROGRESS') {
-                                        Em atendimento
-                                    }
-                                    @case ('CLOSED') {
-                                        Encerrado
-                                    }
-                                }
-                                </span>
+                                        <span>Encerrar</span>
+                                    </button>
+                                </div>
                             </div>
-                        </td>
-                        <td>
-                            <div class="btn-edit" (click)="onEditTicket(ticket)">
-                                <i class="pi pi-eye"></i>
+                            <h3 class="ticket-title">{{item.title}}</h3>
+                            <span class="ticket-service-name">{{item.serviceCategory.name}}</span>
+                            <div class="ticket-info">
+                                <div class="ticket-date">{{ item.createdAt | date: 'dd/MM/yyyy HH:mm' }}</div>
+                                <div class="ticket-price">{{item.serviceCategory.price | currency: 'BRL'}}</div>
                             </div>
-
-                        </td>
-                    </tr>
-                </ng-template>
-            </p-table>
-            </div>
+                            <div class="divider"></div>
+                            <div class="ticket-footer">
+                                <span>{{item.user.name}}</span>
+                                <div class="ic-status-{{item.status.toLowerCase()}}">
+                                    <i class="pi pi-clock"></i>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+                @if (openTickets.length > 0) {
+                    <div class="chip-status" [ngClass]="'status-open'">
+                        <i class="pi pi-question-circle"></i>
+                        <span>Aberto</span>
+                    </div>
+                }
+                <div class="grid-tickets">
+                    @for (item of openTickets; track $index) {
+                        <div class="card-ticket">
+                            <div class="ticket-header">
+                                <span>#{{ $index + 1 }}</span>
+                                <div class="ticket-actions">
+                                    <div class="btn-edit" (click)="onEditTicket(item)" >
+                                        <i class="pi pi-eye"></i>
+                                    </div>
+                                    <button pButton class="btn-done" (click)="updateTicketStatus(item)">
+                                        <i class="pi pi-clock"></i>
+                                        <span>Iniciar</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <h3 class="ticket-title">{{item.title}}</h3>
+                            <span class="ticket-service-name">{{item.serviceCategory.name}}</span>
+                            <div class="ticket-info">
+                                <div class="ticket-date">{{ item.createdAt | date: 'dd/MM/yyyy HH:mm' }}</div>
+                                <div class="ticket-price">{{item.serviceCategory.price | currency: 'BRL'}}</div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="ticket-footer">
+                                <span>{{item.user.name}}</span>
+                                <div class="ic-status-{{item.status.toLowerCase()}}">
+                                    <i class="pi pi-clock"></i>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+                @if (closedTickets.length > 0) {
+                    <div class="chip-status" [ngClass]="'status-closed'">
+                        <i class="pi pi-check-circle"></i>
+                        <span>Encerrado</span>
+                    </div>
+                }
+                <div class="grid-tickets">
+                    @for (item of closedTickets; track $index) {
+                        <div class="card-ticket">
+                            <div class="ticket-header">
+                                <span>#{{ $index + 1 }}</span>
+                                <div class="ticket-actions">
+                                    <div class="btn-edit" (click)="onEditTicket(item)" >
+                                        <i class="pi pi-eye"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="ticket-title">{{item.title}}</h3>
+                            <span class="ticket-service-name">{{item.serviceCategory.name}}</span>
+                            <div class="ticket-info">
+                                <div class="ticket-date">{{ item.createdAt | date: 'dd/MM/yyyy HH:mm' }}</div>
+                                <div class="ticket-price">{{item.serviceCategory.price | currency: 'BRL'}}</div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="ticket-footer">
+                                <span>{{item.user.name}}</span>
+                                <div class="ic-status-{{item.status.toLowerCase()}}">
+                                    <i class="pi pi-clock"></i>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
         </div>
     }@else {
         <div class="edit-ticket">
@@ -79,11 +191,14 @@
                 <div class="header">
                     <h3>Chamado detalhado</h3>
                     <div class="actions-status">
-                        <button pButton [ngClass]="'btn-' + selectedTicket!.status.toLowerCase()">
+                        <button pButton 
+                                [ngClass]="{ 'btn-selected': selectedTicket!.status === 'IN_PROGRESS' }">
                             <i class="pi pi-clock" pButtonIcon></i>
                             <span pButtonLabel>Em atendimento</span>
                         </button>
-                        <button pButton [ngClass]="'btn-' + selectedTicket!.status.toLowerCase()">
+                        
+                        <button pButton 
+                                [ngClass]="{ 'btn-selected': selectedTicket!.status === 'CLOSED' }">
                             <i class="pi pi-check-circle" pButtonIcon></i>
                             <span pButtonLabel>Encerrado</span>
                         </button>

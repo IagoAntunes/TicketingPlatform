@@ -126,12 +126,7 @@
                         padding: 12px 16px;
                     }
 
-                    .btn-in_progress {
-                        background-color: #1E2024;
-                        color: white;
-                    }
-
-                    .btn-closed {
+                    .btn-selected {
                         background-color: #1E2024;
                         color: white;
                     }
@@ -156,35 +151,6 @@
                     justify-content: space-between;
                     align-items: center;
 
-                    .chip-status {
-                        display: inline-flex; 
-                        align-items: center;
-                        padding: 8px 12px;
-                        border-radius: 16px;
-                        font-size: 12px;
-                        font-weight: bold;
-                        gap: 8px;
-
-                        i {
-                            font-size: 16px;
-                            font-weight: bold;
-                        }
-                    }
-
-                    .status-open {
-                        background-color: rgba(204, 61, 106, 0.2); 
-                        color: #CC3D6A;            
-                    }
-
-                    .status-in_progress {
-                        background-color: rgba(53, 94, 197, 0.2);
-                        color: #355EC5;
-                    }
-
-                    .status-closed {
-                        background-color: rgba(80, 139, 38, 0.2);
-                        color: #508B26;
-                    }
 
                 }
 
@@ -270,11 +236,140 @@
 
     }
 
+    .grid-tickets{
+        display: grid; 
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+        gap: 16px;
+        margin-top: 16px;
 
+        .card-ticket{
+            border: 1px solid #E3E5E8;
+            padding: 20px;
+            border-radius: 10px;
 
+            .ticket-header{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
 
+                .ticket-actions{
+                    gap: 8px;
+                    display: flex;
+                    flex-direction: row;
+
+                    .btn-edit{
+                        cursor: pointer;
+                    }
+
+                }
+
+                button{
+                    background: #1E2024;
+                    padding: 7px;
+                    border-radius: 5px;
+                    border: none;
+                }
+            }
+            h3{
+                margin-bottom: 0px;
+            }
+
+            .ticket-title{
+                color: #151619;
+                font-size: 18px;
+                font-weight: bold;
+                margin-bottom: 0px;
+            }
+
+            .ticket-service-name{
+                color: #1E2024;
+                font-size: 14px;
+            }
+
+            .ticket-info{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                margin-top:18px ;
+                gap: 30px;
+
+                .ticket-price{
+                    font-weight: bold;
+                }
+            }
+
+            .divider{
+                border-top: 1px solid #E3E5E8;
+                margin: 12px 0;
+            }
+
+            .ticket-footer{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+
+                span{
+                    font-weight: bold;
+                }
+
+                i{
+                    padding: 6px;
+                }
+
+                .ic-status-in_progress {
+                    background: rgba(53, 94, 197, 0.2); 
+                    border-radius: 999px;
+                }
+
+                .ic-status-closed {
+                    background: rgba(80, 139, 38, 0.2);
+                    border-radius: 999px;
+                }
+
+                .ic-status-open {
+                    background: rgba(204, 61, 106, 0.2);
+                    border-radius: 999px;
+                }
+
+            }
+
+        }
+
+    }
 
 }
+
+.chip-status {
+    display: inline-flex; 
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: bold;
+    gap: 8px;
+
+    i {
+        font-size: 16px;
+        font-weight: bold;
+    }
+}
+
+.status-open {
+    background-color: rgba(204, 61, 106, 0.2); 
+    color: #CC3D6A;            
+}
+
+.status-in_progress {
+    background-color: rgba(53, 94, 197, 0.2);
+    color: #355EC5;
+}
+
+.status-closed {
+    background-color: rgba(80, 139, 38, 0.2);
+    color: #508B26;
+}
+
 
 :host ::ng-deep .table-teste {
 

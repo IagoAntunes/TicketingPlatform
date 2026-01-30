@@ -111,6 +111,18 @@
         }
       }
     },
+    "/technicians": {
+      "get": {
+        "tags": [
+          "Auth"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/client/{id}": {
       "delete": {
         "tags": [
